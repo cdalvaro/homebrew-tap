@@ -46,10 +46,11 @@ class CatboostCli < Formula
 
   bottle do
     root_url "https://github.com/cdalvaro/homebrew-tap/releases/download/catboost-cli-1.2.10_1"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "9413bf0777979999dc18ca89a3124d2c5d2fa56bafe43c389717fd5c7a0dded8"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "651af4b66b3565123fd5bf721cfad286350720fa6e159e6660285051de1910b8"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "fd988be636e7abcdd00fbe175014cb5ad2da20a59b20a352c4543b36a89db6b8"
-    sha256                               x86_64_linux:      "583e65610870b77f0ceee88a675d61919181f9369d091d8d8f3d7e5576fd3991"
+    rebuild 1
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "bdafc56f60d0d3c2bc26d2634b87bb58cb0228df66b34bb33954ad10be28b062"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "59e83d7f284a4de00cbcc7883805fecc27d2fe84e53b60cd779f7d648ed6a35a"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "3bf922cd289b6a9c10452ebad067cb8618a2f4670367d4448ecf3ce82a2df587"
+    sha256                               x86_64_linux:      "7b01d7e3744077b2f5546fc6307ad9e9b6e10943c3f17300e2779d276374bded"
   end
 
   depends_on "cmake" => :build
