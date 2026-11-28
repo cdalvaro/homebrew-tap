@@ -19,10 +19,11 @@ module CatboostConanToolchain
     ENV.llvm_clang
 
     conan_home = Pathname.new(Utils.safe_popen_read("conan", "config", "home").strip)
+    llvm_major_version = Formula["llvm"].version.major
     (conan_home/"settings_user.yml").write <<~YAML
       compiler:
         clang:
-          version: ["#{Formula["llvm"].version.major}"]
+          version: ["#{llvm_major_version}"]
     YAML
   end
 end
