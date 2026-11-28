@@ -12,11 +12,11 @@ class HowardHinnantDate < Formula
   end
 
   bottle do
-    root_url "https://github.com/cdalvaro/homebrew-tap/releases/download/howard-hinnant-date-3.0.5"
-    sha256 cellar: :any, arm64_golden_gate: "85cba9ca6c8f0ddd3e26cef2728e1be408d8cb345fc39af630ebb604f9fdadad"
-    sha256 cellar: :any, arm64_tahoe:       "08c95e99199546ba92d383748ed86b8c751ccce108b5ad324d7354d3b038d3cf"
-    sha256 cellar: :any, arm64_sequoia:     "8e0aa474690e09642b02ece37406212d5061f1a501bf4b9f2da03a33cba960c6"
-    sha256 cellar: :any, x86_64_linux:      "bb7bd22869678482fad61c17d7d8662f5216f05e2e39b1f189441b24861ee205"
+    root_url "https://github.com/cdalvaro/homebrew-tap/releases/download/howard-hinnant-date-3.0.6"
+    sha256 cellar: :any, arm64_golden_gate: "8cf52877218d1e2ebd287559082bf31158b21f4300bd048e779e5c4f4c54a79e"
+    sha256 cellar: :any, arm64_tahoe:       "1868c58ba131526e588e49cd45e71b3a1ea450e422b93614969ddccaa1b8eead"
+    sha256 cellar: :any, arm64_sequoia:     "666b882f51b642133735fb9a2a1d793ffb570336b180f130bab74277302c0ffc"
+    sha256 cellar: :any, x86_64_linux:      "9616f675b07e02571b33a694c7bb3079d573f587937e9ae12cd5d5fc6625cf34"
   end
 
   option "without-string-view", "Disable C++ string view"
