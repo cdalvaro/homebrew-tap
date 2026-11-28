@@ -46,10 +46,11 @@ class CatboostmodelCpp < Formula
 
   bottle do
     root_url "https://github.com/cdalvaro/homebrew-tap/releases/download/catboostmodel-cpp-1.2.10_1"
-    sha256 cellar: :any, arm64_golden_gate: "d76772aef86a504ec73cc7faf2ea9ba2daf4912dce110b8883a34fa7e0c6e656"
-    sha256 cellar: :any, arm64_tahoe:       "1ae951d327cd2a23c31cfad72ffa1791f14694274ffee1adad584395ffe4745d"
-    sha256 cellar: :any, arm64_sequoia:     "9b4db871295fb9d07ead6313306c91c026b5de7dafc4acd0949335769e47f40b"
-    sha256 cellar: :any, x86_64_linux:      "1d1151a74c8681b42ddaa33d7c1b6d2c034cc5123dcfbf06856cb199228d3f93"
+    rebuild 1
+    sha256 cellar: :any, arm64_golden_gate: "a6dc49c3d3ddfcebcc5492de111dafc0ae279c7fe5d87f4d80df7d6a4345d2e7"
+    sha256 cellar: :any, arm64_tahoe:       "214b0f2faa57c94a7640e3ec8a6171856a94ae2985c0a8439f1f37960ce670fb"
+    sha256 cellar: :any, arm64_sequoia:     "6d1a869c0bb37bef8a7a208a6503db644f1c15f1e7b84c91b77ea6b6599ea3ec"
+    sha256 cellar: :any, x86_64_linux:      "065db11707ea16aa5236556d699513258b7d83dd4a742711689fa6989cf45299"
   end
 
   option "with-static", "Also install the static library"
