@@ -210,6 +210,8 @@ El parche añade:
 - La variable de entorno `HOMEBREW_PREFIX`.
 - La variable de entorno `PATH` en el directorio de binarios asociado a `HOMEBREW_PREFIX`.
 
+El paquete oficial arranca `salt-minion` antes del parche, así que el cask lo recarga después para que use el nuevo entorno.
+
 ## Más documentación
 
 Más documentación está disponible en: [Homebrew - Taps](https://docs.brew.sh/Taps)
