@@ -211,6 +211,8 @@ The patch adds:
 - `HOMEBREW_PREFIX` to the environment.
 - `PATH` env variable containing the `HOMEBREW_PREFIX` bin directory.
 
+The official package starts `salt-minion` before the patch, so the cask reloads it afterwards to pick up the new environment.
+
 ### `salt@lts`
 
 [![Badge](https://img.shields.io/badge/saltstack-salt%20LTS-grey?logo=saltproject&color=57BCAD)](https://docs.saltproject.io/salt/install-guide/en/latest/topics/install-by-operating-system/macos.html#lts-downloads)

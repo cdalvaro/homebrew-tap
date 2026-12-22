@@ -31,6 +31,14 @@ cask "salt" do
               plutil -replace EnvironmentVariables.PATH \\
                 -string "{{HOMEBREW_PREFIX}}/bin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin" "$plist"
             done
+            # The pkg has already started the minion with the unpatched plist. bootout can return
+            # before the minion exits, so retry until launchd accepts it again.
+            minion="com.saltstack.salt.minion"
+            launchctl bootout "system/${minion}"
+            for _ in $(seq 30); do
+              launchctl bootstrap system "/Library/LaunchDaemons/${minion}.plist" 2>/dev/null && break
+              sleep 1
+            done
           SH
         ],
         sudo:         true,
