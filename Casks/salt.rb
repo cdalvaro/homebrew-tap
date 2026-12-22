@@ -1,9 +1,9 @@
 cask "salt" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "3008.6"
-  sha256 arm:   "dfe08c4e87f6b7a04d10045a737cb7e746f1c70ab863ddfbbc313a213e450e5d",
-         intel: "08f7590629a13d7c46fb4c20df1005f74bae0ef2d721d82ed9577c72f10aa8ff"
+  version "3008.7"
+  sha256 arm:   "e36579be07c3fd6c16f85ebdb58f2b62196dabefc1486b44c22ed7cb283d3adf",
+         intel: "81dec2a904fa3bb39b5aca7c08ccdc519563998aeeb2532a08f308e0bf675420"
 
   url "https://github.com/saltstack/salt/releases/download/v#{version}/salt-#{version}-py3-#{arch}.pkg"
   name "Salt #{version} LTS"
